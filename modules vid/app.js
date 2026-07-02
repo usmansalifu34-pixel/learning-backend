@@ -1,0 +1,12 @@
+// greet(`susan`)
+// greet("mosh")
+// greet("bro")
+// const names = require('./4-names')
+// const funct = require('./3-modules')
+// const name = require(`./4-names`)
+// const fav = require('./6-alt-flavors')
+// console.log(fav.fav_drink)
+// console.log(fav)
+// funct("usman")
+
+ require('./7-mindgrenade')
